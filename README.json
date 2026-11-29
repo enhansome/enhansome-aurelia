@@ -428,7 +428,7 @@
                     "open_issues": 19,
                     "owner": "stalniy",
                     "repo": "casl",
-                    "stars": 7123,
+                    "stars": 7122,
                     "topics": [
                       "acl",
                       "authorization",
@@ -1831,7 +1831,7 @@
                     "open_issues": 85,
                     "owner": "ag-grid",
                     "repo": "ag-grid",
-                    "stars": 15701,
+                    "stars": 15702,
                     "topics": [
                       "angular",
                       "angular-grid",
@@ -2304,11 +2304,11 @@
                     "id": 20929025,
                     "language": "Go",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T16:27:30Z",
-                    "open_issues": 5318,
+                    "last_commit": "2026-11-28T15:14:01Z",
+                    "open_issues": 5323,
                     "owner": "microsoft",
                     "repo": "TypeScript",
-                    "stars": 111926,
+                    "stars": 111943,
                     "topics": [
                       "javascript",
                       "language",
@@ -2331,10 +2331,10 @@
                     "language": "TypeScript",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-28T06:55:39Z",
-                    "open_issues": 830,
+                    "open_issues": 832,
                     "owner": "DefinitelyTyped",
                     "repo": "DefinitelyTyped",
-                    "stars": 51494,
+                    "stars": 51496,
                     "topics": [
                       "definition",
                       "dts",
@@ -2629,7 +2629,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:54:12.863Z",
+    "last_updated": "2026-11-29T09:57:12.974Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome Aurelia libraries.",
